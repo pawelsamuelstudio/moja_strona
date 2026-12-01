@@ -37,8 +37,8 @@
   const makeUnit = () => {
     const unit = document.createElement("div");
     unit.className = "hero-reel__unit";
-    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--h", [[base + "-poziomy.mp4", "video/mp4"]], base + "-poziomy.jpg"));
-    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--v", [[base + "-pionowy.mp4", "video/mp4"]], base + "-pionowy.jpg"));
+    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--h", [[base + "-poziomy.mp4?v=2", "video/mp4"]], base + "-poziomy.jpg?v=2"));
+    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--v", [[base + "-pionowy.mp4?v=2", "video/mp4"]], base + "-pionowy.jpg?v=2"));
     return unit;
   };
 

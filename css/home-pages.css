@@ -2032,7 +2032,7 @@ html {
   --reel-w: min(80rem, 100vw - 3rem);
   --reel-h: 22.5rem;
   --reel-gap: calc(var(--reel-h) * 0.0389);
-  --reel-radius: calc(var(--reel-h) * 0.0833);
+  --reel-radius: calc(var(--reel-h) * 0.095);
   position: relative;
   width: var(--reel-w);
   height: var(--reel-h);
