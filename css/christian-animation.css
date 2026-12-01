@@ -937,3 +937,9 @@ html {
     grid-template-columns: 1fr;
   }
 }
+
+/* Stala wspolpraca: pojedyncza rolka partnera */
+.partner-reel {
+  max-width: 56rem;
+  margin: 0 auto;
+}
