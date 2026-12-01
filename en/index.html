@@ -50,7 +50,7 @@
   >
 
   <link rel="stylesheet" href="/css/layout.css?v=11">
-  <link rel="stylesheet" href="/css/home-pages.css?v=16">
+  <link rel="stylesheet" href="/css/home-pages.css?v=20">
   <link rel="stylesheet" href="/css/reviews.css?v=10">
 
   <script type="application/ld+json">
@@ -214,25 +214,14 @@
           </h1>
 
 
-          <div class="hero-showreel">
-
-            <img
-              class="hero-showreel__poster"
-              src="/assets/pawel-pauksztello-reel-2025.webp"
-              alt=""
-              aria-hidden="true"
-            >
-
-            <video
-              class="hero-showreel__video"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="none"
-              data-src="/assets/pawel-pauksztello-loop-reel-2025.mp4"
-            ></video>
-
+          <div class="hero-reel" data-hero-reel data-base="/assets/pawel-pauksztello-hero-reel-2026" data-duration="45" role="region" aria-label="Selected animations">
+            <div class="hero-reel__viewport">
+              <div class="hero-reel__track"></div>
+            </div>
+            <button class="hero-reel__toggle" type="button" aria-pressed="false" aria-label="Pause scrolling" data-label-pause="Pause scrolling" data-label-play="Resume scrolling">
+              <span class="hero-reel__icon hero-reel__icon--pause" aria-hidden="true"></span>
+              <span class="hero-reel__icon hero-reel__icon--play" aria-hidden="true"></span>
+            </button>
           </div>
 
 
@@ -2860,6 +2849,7 @@ function changeVideo(event) {
   </script>
 
 
+  <script src="/js/hero-reel.js?v=2" defer></script>
 </body>
 
 </html>

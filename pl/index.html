@@ -40,7 +40,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/layout.css?v=11">
-  <link rel="stylesheet" href="/css/home-pages.css?v=16">
+  <link rel="stylesheet" href="/css/home-pages.css?v=20">
   <link rel="stylesheet" href="/css/reviews.css?v=10">
 
   <script type="application/ld+json">
@@ -148,23 +148,14 @@
             <span class="hero-title__line">chrześcijańskich</span>
           </h1>
 
-          <div class="hero-showreel">
-            <img
-              class="hero-showreel__poster"
-              src="/assets/pawel-pauksztello-reel-2025.webp"
-              alt=""
-              aria-hidden="true"
-            >
-
-            <video
-              class="hero-showreel__video"
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="none"
-              data-src="/assets/pawel-pauksztello-loop-reel-2025.mp4"
-            ></video>
+          <div class="hero-reel" data-hero-reel data-base="/assets/pawel-pauksztello-hero-reel-2026" data-duration="45" role="region" aria-label="Wybrane animacje">
+            <div class="hero-reel__viewport">
+              <div class="hero-reel__track"></div>
+            </div>
+            <button class="hero-reel__toggle" type="button" aria-pressed="false" aria-label="Zatrzymaj przewijanie" data-label-pause="Zatrzymaj przewijanie" data-label-play="Wznów przewijanie">
+              <span class="hero-reel__icon hero-reel__icon--pause" aria-hidden="true"></span>
+              <span class="hero-reel__icon hero-reel__icon--play" aria-hidden="true"></span>
+            </button>
           </div>
 
           <p class="hero-lead">
@@ -1806,5 +1797,6 @@ function changeVideo(event) {
 
   </script>
 
+  <script src="/js/hero-reel.js?v=2" defer></script>
 </body>
 </html>
