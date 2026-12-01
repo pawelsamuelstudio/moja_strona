@@ -34,26 +34,46 @@
     return v;
   };
 
-  let unitIndex = 0;
-
   const makeUnit = () => {
     const unit = document.createElement("div");
     unit.className = "hero-reel__unit";
-    const startAt = (unitIndex * 15) % duration;
-    unitIndex += 1;
-
-    const videos = [
-      makeVideo("hero-reel__tile hero-reel__tile--h", [[base + "-poziomy.mp4", "video/mp4"]], base + "-poziomy.jpg"),
-      makeVideo("hero-reel__tile hero-reel__tile--v", [[base + "-pionowy.mp4", "video/mp4"]], base + "-pionowy.jpg"),
-    ];
-
-    videos.forEach((v) => {
-      unit.appendChild(v);
-      v.addEventListener("loadedmetadata", () => {
-        if (startAt > 0 && v.duration > startAt) v.currentTime = startAt;
-      }, { once: true });
-    });
+    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--h", [[base + "-poziomy.mp4", "video/mp4"]], base + "-poziomy.jpg"));
+    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--v", [[base + "-pionowy.mp4", "video/mp4"]], base + "-pionowy.jpg"));
     return unit;
+  };
+
+  // Kopie krecą się w kolko, wiec przesuniecia rozkladamy rowno na wszystkie:
+  // sasiednie kafelki zawsze dzieli duration / liczba kopii (np. 45 s / 4 = ok. 11 s).
+  // Przeskok udaje sie dopiero, gdy dany fragment filmu jest dostepny,
+  // wiec ponawiamy go przy kolejnych zdarzeniach, az sie uda.
+  const seekTo = (v, t) => {
+    v.dataset.offset = String(t);
+    if (v._seekHandler) return v._seekHandler();
+
+    const handler = () => {
+      const target = parseFloat(v.dataset.offset || "0");
+      if (v.dataset.synced === target.toFixed(1)) return;
+      if (target <= 0.05) { v.dataset.synced = target.toFixed(1); return; }
+      const r = v.seekable;
+      for (let i = 0; i < r.length; i++) {
+        if (r.start(i) <= target && r.end(i) >= target) {
+          try { v.currentTime = target; v.dataset.synced = target.toFixed(1); } catch (e) {}
+          return;
+        }
+      }
+    };
+    v._seekHandler = handler;
+    ["loadedmetadata", "canplay", "progress", "playing"].forEach((ev) => v.addEventListener(ev, handler));
+    handler();
+  };
+
+  const spreadOffsets = () => {
+    const list = Array.from(track.children);
+    const n = list.length;
+    list.forEach((unit, i) => {
+      const t = (i * duration) / n;
+      unit.querySelectorAll("video").forEach((v) => seekTo(v, t));
+    });
   };
 
   const units = () => Array.from(track.children);
@@ -69,8 +89,10 @@
 
   const fill = () => {
     const p = period() || reel.clientHeight * 2.4;
-    const needed = Math.ceil(reel.clientWidth / p) + 2;
+    const needed = Math.max(4, Math.ceil(reel.clientWidth / p) + 2);
+    if (track.children.length >= needed) return;
     while (track.children.length < needed) track.appendChild(makeUnit());
+    spreadOffsets();
   };
 
   track.appendChild(makeUnit());
