@@ -2169,3 +2169,21 @@ html {
     height: 2.375rem;
   }
 }
+
+/* Strona glowna: pierwsza sekcja wypelnia caly ekran pod menu (komputer i tablet) */
+@media (min-width: 561px) {
+  #video.section--hero {
+    min-height: calc(100vh - var(--header-height, 3.75rem));
+    min-height: calc(100svh - var(--header-height, 3.75rem));
+    align-items: center;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+}
+
+@media (min-width: 561px) and (max-width: 768px) {
+  #video.section--hero {
+    min-height: calc(100vh - var(--header-height-mobile, 3.25rem));
+    min-height: calc(100svh - var(--header-height-mobile, 3.25rem));
+  }
+}
