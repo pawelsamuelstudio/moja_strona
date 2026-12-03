@@ -2187,3 +2187,31 @@ html {
     min-height: calc(100svh - var(--header-height-mobile, 3.25rem));
   }
 }
+
+/* Strona glowna: tlo sekcji kontaktowej - animowany kamien 3D (kamien po prawej, tekst po lewej) */
+.hero-media--gem {
+  background: #222222;
+}
+
+.hero-media--gem video {
+  position: absolute;
+  top: 0;
+  left: auto;
+  right: 0;
+  width: 62%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 45%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 35%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 35%);
+}
+
+@media (max-width: 768px) {
+  .hero-media--gem video {
+    width: 100%;
+    object-position: 75% 45%;
+    opacity: 0.55;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
