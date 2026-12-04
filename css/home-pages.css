@@ -2,9 +2,9 @@
   --color-accent: #f0bb1c;
   --color-accent-strong: #e0b31f;
   --color-dark: #111111;
-  --color-black: #000000;
+  --color-black: #313131;
   --color-white: #ffffff;
-  --color-text: #1d1d1d;
+  --color-text: #313131;
   --color-text-soft: #333333;
 
   --container-width: 80rem;
@@ -2213,5 +2213,64 @@ html {
     opacity: 0.55;
     -webkit-mask-image: none;
     mask-image: none;
+  }
+}
+
+/* Strona glowna: nizszy pasek z logo klientow */
+.section--logos {
+  padding-block: 3.5rem 1.5rem;
+}
+
+.section--logos .section-heading {
+  margin-bottom: 1rem;
+}
+
+.section--logos .logo-track a {
+  margin-bottom: 0;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* Strona glowna: nagrody na ciemnym pasku (kolor jak tlo z kamieniem 3D) */
+.section--awards {
+  background: #313131;
+  color: rgba(255, 255, 255, 0.88);
+  padding-block: 2.75rem;
+}
+
+.section--awards .awards-strip__label {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: var(--color-accent);
+  opacity: 1;
+}
+
+.section--awards .awards-strip a:hover,
+.section--awards .awards-strip a:focus-visible {
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .section--logos {
+    padding-block: 2.5rem 1rem;
+  }
+
+  .section--awards {
+    padding-block: 2.25rem;
+  }
+
+  .section--awards .awards-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+  }
+
+  .section--awards .awards-strip li {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .section--awards .awards-strip li::before {
+    line-height: 1.6;
   }
 }
