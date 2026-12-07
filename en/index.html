@@ -50,7 +50,7 @@
   >
 
   <link rel="stylesheet" href="/css/layout.css?v=13">
-  <link rel="stylesheet" href="/css/home-pages.css?v=32">
+  <link rel="stylesheet" href="/css/home-pages.css?v=36">
   <link rel="stylesheet" href="/css/reviews.css?v=12">
 
   <script type="application/ld+json">
@@ -708,109 +708,72 @@
 
       <div class="container">
 
-
         <div class="section-heading">
 
           <h2 class="section-title">
-            A simple, clear and&nbsp;effective process
+            From idea to finished animation
           </h2>
 
           <div class="section-separator section-separator--dark"></div>
 
-        </div>
-
-
-
-        <div class="process-carousel" aria-roledescription="carousel">
-
-
-          <button
-            class="process-carousel__nav process-carousel__nav--prev"
-            type="button"
-            aria-label="Previous slide"
-          >
-            ‹
-          </button>
-
-
-
-          <div class="process-carousel__viewport">
-
-
-            <div class="process-carousel__track">
-
-
-              <article class="process-step">
-
-                <p class="process-step__text">
-                  You share your story.
-                </p>
-
-                <img
-                  src="/assets/image3.png"
-                  alt="Two people discussing a project at a laptop"
-                  loading="lazy"
-                  decoding="async"
-                >
-
-              </article>
-
-
-
-              <article class="process-step">
-
-                <p class="process-step__text">
-                  I create an&nbsp;animation tailored to&nbsp;your message.
-                </p>
-
-                <img
-                  src="/assets/image1.png"
-                  alt="A person creating video content on a computer"
-                  loading="lazy"
-                  decoding="async"
-                >
-
-              </article>
-
-
-
-              <article class="process-step">
-
-                <p class="process-step__text">
-                  You use the finished material.
-                </p>
-
-                <img
-                  src="/assets/image2.png"
-                  alt="Presenting video material to another person"
-                  loading="lazy"
-                  decoding="async"
-                >
-
-              </article>
-
-
-            </div>
-
-
-          </div>
-
-
-
-          <button
-            class="process-carousel__nav process-carousel__nav--next"
-            type="button"
-            aria-label="Next slide"
-          >
-            ›
-          </button>
-
+          <p class="process-lead">
+            I&nbsp;don't just animate. I&nbsp;help you find the idea that brings your message to life on screen.
+          </p>
 
         </div>
 
+        <div class="process-slider" data-process-slider>
+          <button class="process-slider__nav process-slider__nav--prev" type="button" aria-label="Previous step">‹</button>
+
+          <ol class="process-grid" tabindex="0" aria-label="Stages of the process">
+          <li class="process-grid__item">
+            <img class="process-grid__img" src="/assets/image3.png" alt="Talking about the project at a laptop" loading="lazy" decoding="async">
+            <span class="process-grid__num" aria-hidden="true">01</span>
+            <h3 class="process-grid__title">Discovery</h3>
+            <p class="process-grid__text">I&nbsp;get to know your message, your audience and&nbsp;your goal – what should change after people watch the film.</p>
+          </li>
+          <li class="process-grid__item">
+            <img class="process-grid__img" src="/assets/process-02-koncepcja.png" alt="Discussing the animation concept and creative direction with a client" loading="lazy" decoding="async">
+            <span class="process-grid__num" aria-hidden="true">02</span>
+            <h3 class="process-grid__title">Concept &amp; creative direction</h3>
+            <p class="process-grid__text">I&nbsp;propose the idea, style and&nbsp;symbolism, so the visuals stay faithful to the content – including its theology.</p>
+          </li>
+          <li class="process-grid__item">
+            <img class="process-grid__img" src="/assets/process-03-scenariusz.png" alt="Writing the script and shaping the story" loading="lazy" decoding="async">
+            <span class="process-grid__num" aria-hidden="true">03</span>
+            <h3 class="process-grid__title">Script &amp; storytelling</h3>
+            <p class="process-grid__text">I&nbsp;shape the story and&nbsp;its dramatic arc, from the first frame to the closing invitation.</p>
+          </li>
+          <li class="process-grid__item">
+            <img class="process-grid__img" src="/assets/process-04-storyboard.png" alt="Designing the storyboard, characters and colour palette" loading="lazy" decoding="async">
+            <span class="process-grid__num" aria-hidden="true">04</span>
+            <h3 class="process-grid__title">Storyboard &amp; visual design</h3>
+            <p class="process-grid__text">I&nbsp;design the scenes, characters, colours and&nbsp;typography. You approve the direction before animation begins.</p>
+          </li>
+          <li class="process-grid__item">
+            <img class="process-grid__img" src="/assets/image1.png" alt="Animating on a graphics tablet" loading="lazy" decoding="async">
+            <span class="process-grid__num" aria-hidden="true">05</span>
+            <h3 class="process-grid__title">Direction &amp; animation</h3>
+            <p class="process-grid__text">I&nbsp;direct the whole piece and&nbsp;animate it in 2D or 3D, add sound and&nbsp;effects, and&nbsp;make revisions.</p>
+          </li>
+          <li class="process-grid__item">
+            <img class="process-grid__img" src="/assets/image2.png" alt="Handing over the finished animation to the client" loading="lazy" decoding="async">
+            <span class="process-grid__num" aria-hidden="true">06</span>
+            <h3 class="process-grid__title">Final delivery</h3>
+            <p class="process-grid__text">You receive files for social media, YouTube, screens and&nbsp;livestreams – in the formats you need.</p>
+          </li>
+        </ol>
+
+          <button class="process-slider__nav process-slider__nav--next" type="button" aria-label="Next step">›</button>
+        </div>
+
+        <div class="process-slider__dots" data-label="Step"></div>
+
+        <p class="process-note">
+          Already have a&nbsp;script or artwork? I&nbsp;start at the right stage.
+        </p>
 
       </div>
-
     </section>
 
     <section class="section section--light">
@@ -2856,6 +2819,7 @@ function changeVideo(event) {
 
 
   <script src="/js/hero-reel.js?v=5" defer></script>
+  <script src="/js/process-slider.js?v=4" defer></script>
 </body>
 
 </html>
