@@ -2,9 +2,9 @@
   --color-accent: #f0bb1c;
   --color-accent-strong: #e0b31f;
   --color-dark: #111111;
-  --color-black: #313131;
+  --color-black: #1e1e1e;
   --color-white: #ffffff;
-  --color-text: #313131;
+  --color-text: #1e1e1e;
   --color-text-soft: #333333;
 
   --container-width: 80rem;
@@ -2190,7 +2190,7 @@ html {
 
 /* Strona glowna: tlo sekcji kontaktowej - animowany kamien 3D (kamien po prawej, tekst po lewej) */
 .hero-media--gem {
-  background: #313131;
+  background: #1e1e1e;
 }
 
 .hero-media--gem video {
@@ -2233,7 +2233,7 @@ html {
 
 /* Strona glowna: nagrody na ciemnym pasku (kolor jak tlo z kamieniem 3D) */
 .section--awards {
-  background: #313131;
+  background: #1e1e1e;
   color: rgba(255, 255, 255, 0.88);
   padding-block: 2.75rem;
 }

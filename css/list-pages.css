@@ -221,10 +221,10 @@ main.list-page {
   gap: 0.4rem;
   min-height: 2.75rem;
   padding: 0.5rem 1.1rem;
-  border: 2px solid var(--color-black, #313131);
+  border: 2px solid var(--color-black, #1e1e1e);
   border-radius: 999px;
   background: transparent;
-  color: var(--color-black, #313131);
+  color: var(--color-black, #1e1e1e);
   font: inherit;
   font-size: 1rem;
   font-weight: 600;
@@ -237,7 +237,7 @@ main.list-page {
 }
 
 .portfolio-filter[aria-pressed="true"] {
-  background: var(--color-black, #313131);
+  background: var(--color-black, #1e1e1e);
   color: var(--color-accent, #f0bb1c);
 }
 
@@ -277,7 +277,7 @@ main.list-page {
 .portfolio-badge--award {
   border-color: var(--color-accent, #f0bb1c);
   background: var(--color-accent, #f0bb1c);
-  color: var(--color-black, #313131);
+  color: var(--color-black, #1e1e1e);
 }
 
 @media (max-width: 768px) {
