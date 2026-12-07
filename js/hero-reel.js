@@ -19,7 +19,9 @@
     v.defaultMuted = true;
     v.loop = true;
     v.playsInline = true;
-    v.autoplay = true;
+    // nie startujemy od razu: film rusza dopiero po przeskoku do swojego miejsca,
+    // a do tego czasu widac statyczny kadr z tego samego miejsca (poster)
+    v.autoplay = false;
     v.preload = "auto";
     v.setAttribute("muted", "");
     v.setAttribute("playsinline", "");
@@ -34,12 +36,25 @@
     return v;
   };
 
+  // na telefonie lzejsze pliki
+  const small = window.matchMedia("(max-width: 768px)").matches;
+  const sfx = small ? "-m" : "";
+  const VER = "?v=3";
+  const POSTERS = 4; // kadry statyczne z 4 miejsc startu: 0, 1/4, 2/4, 3/4 dlugosci
+
+  const posterFor = (kind, t) => `${base}-${kind}-${Math.round((t / duration) * POSTERS) % POSTERS}.webp${VER}`;
+
   const makeUnit = () => {
     const unit = document.createElement("div");
     unit.className = "hero-reel__unit";
-    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--h", [[base + "-poziomy.mp4?v=2", "video/mp4"]], base + "-poziomy.jpg?v=2"));
-    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--v", [[base + "-pionowy.mp4?v=2", "video/mp4"]], base + "-pionowy.jpg?v=2"));
+    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--h", [[`${base}-poziomy${sfx}.mp4${VER}`, "video/mp4"]], posterFor("poziomy", 0)));
+    unit.appendChild(makeVideo("hero-reel__tile hero-reel__tile--v", [[`${base}-pionowy${sfx}.mp4${VER}`, "video/mp4"]], posterFor("pionowy", 0)));
     return unit;
+  };
+
+  let visible = true;
+  const startIfReady = (v) => {
+    if (visible && v.dataset.synced !== undefined) v.play().catch(() => {});
   };
 
   // Kopie krecą się w kolko, wiec przesuniecia rozkladamy rowno na wszystkie:
@@ -53,17 +68,21 @@
     const handler = () => {
       const target = parseFloat(v.dataset.offset || "0");
       if (v.dataset.synced === target.toFixed(1)) return;
-      if (target <= 0.05) { v.dataset.synced = target.toFixed(1); return; }
+      if (target <= 0.05) { v.dataset.synced = target.toFixed(1); startIfReady(v); return; }
       const r = v.seekable;
       for (let i = 0; i < r.length; i++) {
         if (r.start(i) <= target && r.end(i) >= target) {
-          try { v.currentTime = target; v.dataset.synced = target.toFixed(1); } catch (e) {}
+          try {
+            v.addEventListener("seeked", () => startIfReady(v), { once: true });
+            v.currentTime = target;
+            v.dataset.synced = target.toFixed(1);
+          } catch (e) {}
           return;
         }
       }
     };
     v._seekHandler = handler;
-    ["loadedmetadata", "canplay", "progress", "playing"].forEach((ev) => v.addEventListener(ev, handler));
+    ["loadedmetadata", "canplay", "progress"].forEach((ev) => v.addEventListener(ev, handler));
     handler();
   };
 
@@ -72,12 +91,16 @@
     const n = list.length;
     list.forEach((unit, i) => {
       const t = (i * duration) / n;
-      unit.querySelectorAll("video").forEach((v) => seekTo(v, t));
+      unit.querySelectorAll("video").forEach((v) => {
+        const kind = v.classList.contains("hero-reel__tile--v") ? "pionowy" : "poziomy";
+        v.poster = posterFor(kind, t);
+        seekTo(v, t);
+      });
     });
   };
 
   const units = () => Array.from(track.children);
-  const playAll = () => track.querySelectorAll("video").forEach((v) => { v.play().catch(() => {}); });
+  const playAll = () => track.querySelectorAll("video").forEach(startIfReady);
   const pauseAll = () => track.querySelectorAll("video").forEach((v) => v.pause());
 
   const period = () => {
@@ -102,7 +125,6 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let userPaused = reduceMotion;
   let hoverPaused = false;
-  let visible = true;
   let offset = 0;
   let last = 0;
 
