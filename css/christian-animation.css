@@ -969,3 +969,19 @@ html {
     height: 3.5rem;
   }
 }
+/* Karty przykładów z animowaną pętlą (podstrona social media) */
+.example-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.video-embed--loop video {
+  object-fit: cover;
+}
+
+.example-link:hover h3,
+.example-link:focus-visible h3 {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
