@@ -7,7 +7,7 @@
   --color-text: #1e1e1e;
   --color-text-soft: #333333;
 
-  --container-width: 80rem;
+  --container-width: 90rem;
   --container-padding: 1.5rem;
 
   --section-space-y: 6rem;
@@ -331,8 +331,8 @@ select {
 .video-overlay {
   position: relative;
   z-index: 1;
-  width: min(100% - 3rem, 80rem);
-  max-width: 80rem;
+  width: min(100% - 3rem, 90rem);
+  max-width: 90rem;
   margin-inline: auto;
   text-align: left;
   color: var(--color-white);
@@ -359,6 +359,11 @@ select {
   font-size: var(--fs-lead);
   color: var(--color-white);
   text-align: left;
+}
+
+/* po poszerzeniu kontenera do 90rem tekst zostaje tej samej dlugosci co wczesniej */
+.hero-lead {
+  max-width: 77rem;
 }
 
 .video-overlay .btn {
@@ -800,7 +805,7 @@ select {
 .video-overlay2 {
   position: relative;
   z-index: 2;
-  width: min(100% - 3rem, 80rem);
+  width: min(100% - 3rem, 90rem);
   margin: 0 auto;
   padding: 4.5rem 0 6rem;
   background: rgba(0, 0, 0, 0.18);
@@ -1534,7 +1539,7 @@ select {
   }
 
   .video-overlay2 {
-    width: min(100% - 2.5rem, 80rem);
+    width: min(100% - 2.5rem, 90rem);
     padding: 3rem 0 4rem;
   }
 
@@ -2029,7 +2034,7 @@ html {
 
 /* Przewijany pasek z reelem (strona glowna) */
 .hero-reel {
-  --reel-w: min(80rem, 100vw - 3rem);
+  --reel-w: min(90rem, 100vw - 3rem);
   --reel-h: 22.5rem;
   --reel-gap: calc(var(--reel-h) * 0.0389);
   --reel-radius: calc(var(--reel-h) * 0.095);

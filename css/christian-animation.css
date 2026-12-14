@@ -7,7 +7,7 @@
   --color-text: #1e1e1e;
   --color-text-soft: #333333;
 
-  --container-width: 80rem;
+  --container-width: 90rem;
   --container-padding: 1.5rem;
 
   --section-space-y: 6rem;
@@ -241,8 +241,8 @@ select {
 .hero-content {
   position: relative;
   z-index: 1;
-  width: min(100% - 3rem, 80rem);
-  max-width: 80rem;
+  width: min(100% - 3rem, 90rem);
+  max-width: 90rem;
   margin-inline: auto;
   text-align: left;
   color: var(--color-white);
@@ -989,7 +989,7 @@ html {
 /* Przewijany pasek w hero podstrony social media - ten sam co reel na stronie glownej
    (montaz poziomy 16:9 i pionowy 9:16, js/hero-reel.js) */
 .hero-reel {
-  --reel-w: min(80rem, 100vw - 3rem);
+  --reel-w: min(90rem, 100vw - 3rem);
   --reel-h: 22.5rem;
   --reel-gap: calc(var(--reel-h) * 0.0389);
   --reel-radius: calc(var(--reel-h) * 0.095);
