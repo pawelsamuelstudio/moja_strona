@@ -39,7 +39,7 @@
   // na telefonie lzejsze pliki
   const small = window.matchMedia("(max-width: 768px)").matches;
   const sfx = small ? "-m" : "";
-  const VER = "?v=3";
+  const VER = "?v=4";
   const POSTERS = 4; // kadry statyczne z 4 miejsc startu: 0, 1/4, 2/4, 3/4 dlugosci
 
   const posterFor = (kind, t) => `${base}-${kind}-${Math.round((t / duration) * POSTERS) % POSTERS}.webp${VER}`;
