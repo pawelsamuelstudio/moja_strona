@@ -369,7 +369,7 @@ select {
 /* zdanie o wspolpracy ze studiami - link do strony Stala wspolpraca */
 .hero-lead__link {
   display: block;
-  margin-top: 0.5rem;
+  margin-top: 0.3rem;
   color: var(--color-accent);
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -379,6 +379,7 @@ select {
 .hero-lead__link:hover {
   text-decoration-thickness: 2px;
 }
+
 
 .video-overlay .btn {
   display: inline-flex;
