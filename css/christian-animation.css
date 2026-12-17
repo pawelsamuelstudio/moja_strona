@@ -1125,3 +1125,9 @@ html {
     height: 2.375rem;
   }
 }
+
+
+/* Stala wspolpraca: mapa wspolpracy pod opisem uslugi */
+.collab-map {
+  margin-top: 3.75rem;
+}

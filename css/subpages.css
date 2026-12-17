@@ -293,3 +293,38 @@ main.subpage-content {
     margin: 2.25rem auto;
   }
 }
+
+
+/* kilka poziomych filmów obok siebie */
+.project-videos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 56.25rem;
+  margin: 1.5rem auto 3.75rem;
+}
+
+.project-videos iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 0.75rem;
+  background: #000;
+  display: block;
+}
+
+.project-shorts--5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+  .project-videos {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .project-shorts--5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
