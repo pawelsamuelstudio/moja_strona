@@ -225,3 +225,42 @@ main.info-page {
     min-width: 0;
   }
 }
+
+/* =========================
+   O MNIE / ABOUT: narzedzia
+   ========================= */
+
+.about-tools-section {
+  padding-bottom: 0;
+}
+
+.tools-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: var(--space-md, 1rem);
+}
+
+.tools-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--color-black, #000);
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+
+.tools-list__abbr {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+  border-radius: 0.5rem;
+  background: var(--color-black, #000);
+  color: var(--color-accent, #f2c12e);
+  font-weight: 700;
+}

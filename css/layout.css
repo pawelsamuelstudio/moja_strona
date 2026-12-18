@@ -234,6 +234,17 @@ h1, h2, h3, h4, h5, h6,
   color: #fff;
 }
 
+/* Wezsze ekrany desktop: menu miesci sie bez ucinania */
+@media (min-width: 769px) and (max-width: 1280px) {
+  .center-links {
+    gap: clamp(0.875rem, 2.4vw, 2.5rem);
+  }
+
+  .center-links a {
+    font-size: clamp(0.95rem, 1.55vw, 1.375rem);
+  }
+}
+
 /* Desktop hard rules */
 @media (min-width: 769px) {
   .center-links {
