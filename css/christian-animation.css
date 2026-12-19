@@ -1131,3 +1131,8 @@ html {
 .collab-map {
   margin-top: 3.75rem;
 }
+
+/* wyrozniony przyklad na cala szerokosc siatki */
+.example-grid .video-card--featured {
+  grid-column: 1 / -1;
+}
