@@ -390,3 +390,29 @@ main.subpage-content {
     grid-column: 1 / -1;
   }
 }
+
+
+/* Seria pionowych filmow na pelna szerokosc kontenera (Twoje pomysly w 3D) */
+.project-subheading--wide {
+  max-width: none;
+  margin: 2.5rem 0 0;
+}
+
+.project-shorts--wide {
+  max-width: none;
+  margin: 1.25rem 0 0;
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+  justify-content: stretch;
+}
+
+.project-shorts-note {
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 560px) {
+  .project-shorts--wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
