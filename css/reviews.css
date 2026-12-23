@@ -353,11 +353,6 @@
   font-size: 1.0625rem;
 }
 
-.review-video__body .review-video__note {
-  font-size: 0.9375rem;
-  margin-top: 1rem;
-}
-
 @media (max-width: 768px) {
   .has-review-video .review-video {
     grid-template-columns: minmax(0, 1fr);
@@ -373,12 +368,6 @@
   font-size: 1.125rem;
   line-height: 1.5;
   margin-bottom: 1.25rem;
-}
-
-.review-video__player::cue {
-  background: rgba(0, 0, 0, 0.75);
-  color: #ffffff;
-  font-size: 130%;
 }
 
 /* Podtytuly rozdzielajace wideo i opinie z Google */
@@ -420,9 +409,8 @@
 /* Ciemny pas na cala szerokosc pod opiniami wideo */
 .has-review-video .review-video-band {
   padding: 3rem 0 3.5rem;
-  background: #2b3943;
-  box-shadow: 0 0 0 100vmax #2b3943;
-  clip-path: inset(0 -100vmax);
+  background: #1e1e1e;
+  border-image: linear-gradient(#1e1e1e, #1e1e1e) fill 0 / 0 / 0 100vmax;
 }
 
 .has-review-video .review-video-band .review-subtitle {
