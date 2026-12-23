@@ -469,12 +469,11 @@
   width: 2.75rem;
   height: 2.75rem;
   padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  border: 0;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.55);
-  color: #ffffff;
+  background: #f0bb1c;
+  color: #1e1e1e;
   cursor: pointer;
-  backdrop-filter: blur(4px);
   transition: background 0.2s ease;
 }
 
@@ -482,13 +481,14 @@
   display: none;
 }
 
-.review-video__toggle:hover,
-.review-video__toggle:focus-visible {
-  background: rgba(0, 0, 0, 0.8);
+@media (hover: hover) {
+  .review-video__toggle:hover {
+    background: #ffffff;
+  }
 }
 
 .review-video__toggle:focus-visible {
-  outline: 2px solid #f0bb1c;
+  outline: 2px solid #ffffff;
   outline-offset: 2px;
 }
 
