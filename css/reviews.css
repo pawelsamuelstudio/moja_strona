@@ -391,6 +391,7 @@
 /* Karta opinii bez ramki, spojna z karta wideo */
 .has-review-video .review-carousel {
   border: 0;
+  box-shadow: none;
 }
 
 @media (min-width: 769px) {
@@ -408,9 +409,9 @@
 
 /* Ciemny pas na cala szerokosc pod opiniami wideo */
 .has-review-video .review-video-band {
-  padding: 3rem 0 3.5rem;
+  padding: 0 0 4rem;
   background: #1e1e1e;
-  border-image: linear-gradient(#1e1e1e, #1e1e1e) fill 0 / 0 / 0 100vmax;
+  border-image: linear-gradient(#1e1e1e, #1e1e1e) fill 0 / 0 / 1px 100vmax 0;
 }
 
 .has-review-video .review-video-band .review-subtitle {
@@ -419,4 +420,34 @@
 
 .has-review-video .review-video {
   box-shadow: none;
+}
+/* Ciemne tlo od tytulu sekcji do konca opinii wideo */
+.section.section--video-reviews {
+  padding-top: 0;
+}
+
+.has-review-video .section-heading {
+  margin-bottom: 0;
+  padding: 5rem 0 3rem;
+  background: #1e1e1e;
+  border-image: linear-gradient(#1e1e1e, #1e1e1e) fill 0 / 0 / 0 100vmax;
+}
+
+.has-review-video .section-title {
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .has-review-video .section-heading {
+    padding: 3.5rem 0 2.25rem;
+  }
+
+  .has-review-video .review-video-band {
+    padding-bottom: 3rem;
+  }
+}
+
+/* O mnie: odstep miedzy narzedziami a ciemnym tlem */
+.section.about-tools-section:has(+ .section--video-reviews) {
+  padding-bottom: 5rem;
 }
