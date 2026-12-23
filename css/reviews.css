@@ -410,8 +410,7 @@
 /* Ciemny pas na cala szerokosc pod opiniami wideo */
 .has-review-video .review-video-band {
   padding: 0 0 4rem;
-  background: #1e1e1e;
-  border-image: linear-gradient(#1e1e1e, #1e1e1e) fill 0 / 0 / 1px 100vmax 0;
+  border-image: linear-gradient(#1e1e1e, #1e1e1e) fill 0 / 0 / 4px 100vmax 0;
 }
 
 .has-review-video .review-video-band .review-subtitle {
@@ -429,7 +428,6 @@
 .has-review-video .section-heading {
   margin-bottom: 0;
   padding: 5rem 0 3rem;
-  background: #1e1e1e;
   border-image: linear-gradient(#1e1e1e, #1e1e1e) fill 0 / 0 / 0 100vmax;
 }
 
@@ -450,4 +448,84 @@
 /* O mnie: odstep miedzy narzedziami a ciemnym tlem */
 .section.about-tools-section:has(+ .section--video-reviews) {
   padding-bottom: 5rem;
+}
+
+/* Przycisk odtwarzania jak przy showreelu */
+.review-video__media {
+  position: relative;
+}
+
+.review-video__media .review-video__player {
+  cursor: pointer;
+}
+
+.review-video__toggle {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: background 0.2s ease;
+}
+
+.review-video__toggle[hidden] {
+  display: none;
+}
+
+.review-video__toggle:hover,
+.review-video__toggle:focus-visible {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.review-video__toggle:focus-visible {
+  outline: 2px solid #f0bb1c;
+  outline-offset: 2px;
+}
+
+.review-video__icon {
+  width: 0;
+  height: 0;
+  margin-left: 0.2rem;
+  border-top: 0.45rem solid transparent;
+  border-bottom: 0.45rem solid transparent;
+  border-left: 0.7rem solid currentColor;
+}
+
+.review-video__toggle.is-playing .review-video__icon {
+  box-sizing: border-box;
+  width: 0.75rem;
+  height: 0.875rem;
+  margin-left: 0;
+  border-width: 0 0.25rem;
+  border-style: solid;
+  border-color: currentColor;
+}
+
+.review-video__company a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.review-video__company a:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 768px) {
+  .review-video__toggle {
+    right: 0.625rem;
+    bottom: 0.625rem;
+    width: 2.375rem;
+    height: 2.375rem;
+  }
 }

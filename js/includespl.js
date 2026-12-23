@@ -21,6 +21,7 @@
 
   // Karuzela opinii
   initReviewCarousel();
+  initReviewVideos();
 
   // Rok w stopce
   const yearEl = document.getElementById("year");
@@ -151,4 +152,41 @@ function initReviewCarousel() {
 
   showReview(0);
   startAutoplay();
+}
+
+// Rekomendacje wideo: jeden maly przycisk zamiast paska odtwarzacza
+function initReviewVideos() {
+  const videos = Array.from(document.querySelectorAll(".has-review-video .review-video__player"));
+
+  videos.forEach((video) => {
+    const button = video.parentElement.querySelector(".review-video__toggle");
+    if (!button) return;
+
+    video.removeAttribute("controls");
+    button.hidden = false;
+
+    const update = () => {
+      const playing = !video.paused && !video.ended;
+      button.classList.toggle("is-playing", playing);
+      button.setAttribute("aria-label", playing ? button.dataset.labelPause : button.dataset.labelPlay);
+    };
+
+    const toggle = () => {
+      if (video.paused) {
+        videos.forEach((other) => { if (other !== video) other.pause(); });
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    };
+
+    button.addEventListener("click", toggle);
+    video.addEventListener("click", toggle);
+    video.addEventListener("play", update);
+    video.addEventListener("pause", update);
+    video.addEventListener("ended", () => {
+      video.load(); // powrot do zdjecia startowego
+      update();
+    });
+  });
 }

@@ -16,13 +16,18 @@
   <div class="review-video-band">
   <h3 class="review-subtitle">Rekomendacje wideo</h3>
   <div class="review-video">
-    <video class="review-video__player" controls playsinline preload="none" poster="/assets/austin-smith-bible-unbound-testimonial-poster.jpg" aria-label="Rekomendacja wideo – Austin Smith, Bible Unbound">
+    <div class="review-video__media">
+    <video class="review-video__player" controls controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture playsinline preload="none" poster="/assets/austin-smith-bible-unbound-testimonial-poster.jpg" aria-label="Rekomendacja wideo – Austin Smith, Bible Unbound">
       <source src="/assets/austin-smith-bible-unbound-testimonial-pl.mp4" type="video/mp4">
     </video>
+    <button class="review-video__toggle" type="button" hidden aria-label="Odtwórz rekomendację wideo" data-label-play="Odtwórz rekomendację wideo" data-label-pause="Zatrzymaj wideo">
+      <span class="review-video__icon" aria-hidden="true"></span>
+    </button>
+    </div>
     <div class="review-video__body">
       <p class="review-video__quote">„Bierze pomysł, wydobywa jego istotę i&nbsp;naprawdę ożywia historię”.</p>
       <p class="review-video__author">Austin Smith</p>
-      <p class="review-video__company">Bible Unbound</p>
+      <p class="review-video__company"><a href="https://www.youtube.com/@BibleUnbound" target="_blank" rel="noopener noreferrer" aria-label="Bible Unbound – kanał YouTube (otwiera się w nowej karcie)">Bible Unbound</a></p>
     </div>
   </div>
   </div>

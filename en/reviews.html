@@ -15,13 +15,18 @@
   <div class="review-video-band">
   <h3 class="review-subtitle">Video testimonials</h3>
   <div class="review-video">
-    <video class="review-video__player" controls playsinline preload="none" poster="/assets/austin-smith-bible-unbound-testimonial-poster.jpg" aria-label="Video testimonial – Austin Smith, Bible Unbound">
+    <div class="review-video__media">
+    <video class="review-video__player" controls controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture playsinline preload="none" poster="/assets/austin-smith-bible-unbound-testimonial-poster.jpg" aria-label="Video testimonial – Austin Smith, Bible Unbound">
       <source src="/assets/austin-smith-bible-unbound-testimonial-en.mp4" type="video/mp4">
     </video>
+    <button class="review-video__toggle" type="button" hidden aria-label="Play video testimonial" data-label-play="Play video testimonial" data-label-pause="Pause video">
+      <span class="review-video__icon" aria-hidden="true"></span>
+    </button>
+    </div>
     <div class="review-video__body">
       <p class="review-video__quote">“He takes the idea, captures the essence and really brings the story to life.”</p>
       <p class="review-video__author">Austin Smith</p>
-      <p class="review-video__company">Bible Unbound</p>
+      <p class="review-video__company"><a href="https://www.youtube.com/@BibleUnbound" target="_blank" rel="noopener noreferrer" aria-label="Bible Unbound – YouTube channel (opens in a new tab)">Bible Unbound</a></p>
     </div>
   </div>
   </div>
