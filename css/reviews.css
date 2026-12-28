@@ -529,3 +529,22 @@
     height: 2.375rem;
   }
 }
+
+/* Inicjal, gdy autor opinii nie ma zdjecia w Google */
+.review-card__initial {
+  display: grid;
+  place-items: center;
+  width: 76%;
+  height: 76%;
+  border-radius: 50%;
+  background: #5d4037;
+  color: #ffffff;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .review-card__initial {
+    font-size: 2rem;
+  }
+}
