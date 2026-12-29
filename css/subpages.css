@@ -416,3 +416,47 @@ main.subpage-content {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* petle w pelnym kadrze 16:9 */
+.project-loops--wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-loops--wide video {
+  aspect-ratio: 16 / 9;
+}
+
+.project-link {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* banery strony internetowej: komputer i telefon */
+.project-loops--banner {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.project-loops--banner video {
+  aspect-ratio: 73 / 15;
+}
+
+.project-loops--phone video {
+  aspect-ratio: 18 / 25;
+}
+
+.project-figure {
+  margin: 0 0 1rem;
+}
+
+.project-figure figcaption {
+  margin-top: 0.625rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.project-note {
+  max-width: 56.25rem;
+  margin: 0.75rem auto -1.5rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
