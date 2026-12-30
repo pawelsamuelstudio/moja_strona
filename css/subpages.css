@@ -650,3 +650,7 @@ main.subpage-content {
     max-width: 15rem;
   }
 }
+
+.project-case__wide {
+  grid-column: 1 / -1;
+}
