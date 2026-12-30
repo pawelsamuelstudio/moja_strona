@@ -615,3 +615,38 @@ main.subpage-content {
     font-size: 0.875rem;
   }
 }
+
+/* etapy: ilustracja, czesci, animacja pionowa - rowna wysokosc */
+.project-stages {
+  display: grid;
+  grid-template-columns: 1.5fr 1.5fr 0.5625fr;
+  gap: 1.25rem;
+}
+
+.project-stages figure {
+  margin: 0;
+}
+
+.project-stages img,
+.project-stages video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+.project-stages figcaption {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .project-stages {
+    grid-template-columns: 1fr;
+  }
+
+  .project-stages video {
+    max-width: 15rem;
+  }
+}
