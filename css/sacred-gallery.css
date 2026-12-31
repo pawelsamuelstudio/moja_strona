@@ -152,3 +152,90 @@
     margin-top: 3.5rem;
   }
 }
+
+/* =========================
+   Ciemny pasek menu i stopka: tylko w galerii
+   (ten plik wczytują wyłącznie podstrony Sacred Art in Motion)
+   ========================= */
+:root {
+  --header-bg: #0e0d0b;
+  --gallery-text: #f2ece0;
+  --gallery-line: #2f2a21;
+  --gallery-logo: brightness(0) invert(0.94) sepia(0.12);
+}
+
+html,
+body {
+  background: var(--header-bg);
+}
+
+#mainHeader {
+  border-bottom: 1px solid var(--gallery-line);
+}
+
+.logo-container img,
+.footer-socials a:not(.lang-switch) img {
+  filter: var(--gallery-logo);
+}
+
+.center-links a,
+.mobile-menu a,
+.footer,
+.footer-links-list a,
+.footer-accordion-toggle,
+.footer-bottom a {
+  color: var(--gallery-text);
+}
+
+.center-links a {
+  font-weight: 600;
+}
+
+.center-links a:hover,
+.mobile-menu a:hover,
+.footer-links-list a:hover,
+.footer-bottom a:hover {
+  color: var(--color-accent, #f0bb1c);
+}
+
+.hamburger span {
+  background: var(--gallery-text);
+}
+
+.footer,
+.footer-bottom {
+  border-top-color: var(--gallery-line);
+}
+
+.footer-divider {
+  background: var(--gallery-line);
+}
+
+.footer .subscribe-btn {
+  border: 1px solid #8d8066;
+  background: transparent;
+  color: var(--gallery-text);
+}
+
+.footer .subscribe-btn:hover {
+  border-color: var(--color-accent, #f0bb1c);
+  background: transparent;
+  color: var(--color-accent, #f0bb1c);
+}
+
+.footer-socials a:not(.lang-switch):hover img {
+  filter: var(--gallery-logo);
+}
+
+.footer-socials .lang-switch:hover img {
+  filter: none;
+}
+
+#site-header a:focus-visible,
+.hamburger:focus-visible,
+.mobile-menu a:focus-visible,
+.footer a:focus-visible,
+.footer button:focus-visible {
+  outline: 3px solid var(--color-accent, #f0bb1c);
+  outline-offset: 3px;
+}
