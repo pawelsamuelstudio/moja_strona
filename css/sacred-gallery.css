@@ -1,6 +1,7 @@
 /* Sacred Art in Motion: galeria animowanej sztuki sakralnej */
 .sacred {
   --art: min(54rem, max(28rem, calc(100vh - 14.25rem)));
+  --art-wide: min(86rem, max(28rem, calc((100vh - 14.25rem) * 16 / 9)));
   --label: 21rem;
   --gap: 2.75rem;
   background: #0e0d0b;
@@ -11,7 +12,8 @@
 .sacred-intro,
 .exhibit,
 .sacred-end {
-  width: min(100%, calc(var(--art) + var(--gap) + var(--label)));
+  /* wspólna szerokość: nagłówek, prace i linki trzymają jedną lewą linię */
+  width: min(100%, calc(var(--art-wide) + var(--gap) + var(--label)));
   margin-inline: auto;
 }
 
@@ -31,6 +33,7 @@
   display: grid;
   grid-template-columns: minmax(0, var(--art)) minmax(15rem, var(--label));
   gap: var(--gap);
+  justify-content: start;
   align-items: end;
   margin-top: 1.5rem;
   scroll-margin-top: 6rem;
@@ -51,6 +54,26 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* praca pozioma 16:9 */
+.exhibit--wide {
+  --art: var(--art-wide);
+}
+
+.exhibit--wide .exhibit__frame {
+  aspect-ratio: 16 / 9;
+}
+
+/* praca po prawej, podpis po wewnętrznej stronie */
+@media (min-width: 901px) {
+  .exhibit--right {
+    grid-template-columns: minmax(15rem, var(--label)) minmax(0, var(--art));
+  }
+
+  .exhibit--right .exhibit__label {
+    order: -1;
+  }
 }
 
 .exhibit__title {

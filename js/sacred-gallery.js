@@ -11,6 +11,7 @@
     const sound = el.querySelector('[data-role="sound"]');
     let wanted = !calm;
     let fade = 0;
+    let fresh = true;
 
     video.muted = true;
     el.querySelector(".exhibit__controls").hidden = false;
@@ -19,10 +20,15 @@
       motion.textContent = wanted ? motion.dataset.pause : motion.dataset.play;
     };
 
-    const start = () => video.play().catch(() => {
-      wanted = false;
-      label();
-    });
+    const start = () => {
+      // data-start: pierwsze odtworzenie od podanej sekundy, kolejne pętle od zera
+      if (fresh && video.dataset.start) video.currentTime = Number(video.dataset.start);
+      fresh = false;
+      return video.play().catch(() => {
+        wanted = false;
+        label();
+      });
+    };
 
     motion.addEventListener("click", () => {
       wanted = !wanted;

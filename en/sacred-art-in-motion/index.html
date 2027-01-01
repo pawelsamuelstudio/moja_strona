@@ -42,11 +42,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="/assets/sacred-art-in-motion-radiance-cover.webp?v=2" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/sacred-art-in-motion-presence-cover.webp" type="image/webp" fetchpriority="high">
 
   <link rel="stylesheet" href="/css/layout.css?v=15">
   <link rel="stylesheet" href="/css/home-pages.css?v=42">
-  <link rel="stylesheet" href="/css/sacred-gallery.css?v=3">
+  <link rel="stylesheet" href="/css/sacred-gallery.css?v=4">
 
   <script type="application/ld+json">
 {
@@ -74,10 +74,38 @@
             "@type": "ListItem",
             "position": 1,
             "item": {
+              "@id": "https://pawelmotion.com/en/sacred-art-in-motion/#presence"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
               "@id": "https://pawelmotion.com/en/sacred-art-in-motion/#radiance"
             }
           }
         ]
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://pawelmotion.com/en/sacred-art-in-motion/#presence",
+      "url": "https://pawelmotion.com/en/sacred-art-in-motion/#presence",
+      "name": "Presence – animated altar: water, fire and the Host",
+      "description": "A looping 3D animation: above a stone altar, water, fire and the Host emerge in turn from behind a passing column.",
+      "thumbnailUrl": [
+        "https://pawelmotion.com/assets/sacred-art-in-motion-presence-cover.webp"
+      ],
+      "contentUrl": "https://pawelmotion.com/assets/sacred-art-in-motion-presence.mp4",
+      "uploadDate": "2027-01-01T12:00:00+01:00",
+      "duration": "PT1M30S",
+      "width": 1920,
+      "height": 1080,
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "name": "Paweł Pauksztełło",
+        "url": "https://pawelmotion.com/"
       }
     },
     {
@@ -183,6 +211,40 @@
     </header>
 
     <!-- KOLEJNA PRACA: skopiuj cały <article>, zmień id, pliki, tytuł, opis i aria-label; dopisz ją też w JSON-LD -->
+    <article class="exhibit exhibit--wide exhibit--right" id="presence" aria-labelledby="presence-title">
+      <div class="exhibit__frame">
+        <video
+          class="exhibit__video"
+          width="1920"
+          height="1080"
+          poster="/assets/sacred-art-in-motion-presence-cover.webp"
+          aria-label="An altar before an arched wall in warm light; from behind a passing column, water, fire and the Host marked with a cross appear above it in turn, a drop of blood running down the Host"
+          data-start="5"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+        >
+          <source src="/assets/sacred-art-in-motion-presence.mp4" type="video/mp4">
+          <img src="/assets/sacred-art-in-motion-presence-cover.webp" alt="An altar before an arched wall in warm light; from behind a passing column, water, fire and the Host marked with a cross appear above it in turn, a drop of blood running down the Host" width="1920" height="1080">
+        </video>
+      </div>
+
+      <div class="exhibit__label">
+        <h2 class="exhibit__title" id="presence-title">Presence</h2>
+        <p class="exhibit__year">2027</p>
+        <p class="exhibit__text">Water, fire and the&nbsp;Host emerge in turn from behind a&nbsp;column.</p>
+
+        <div class="exhibit__controls" role="group" aria-label="“Presence” animation controls" hidden>
+          <button type="button" class="exhibit__btn" data-role="sound" data-on="Sound on" data-off="Mute">Sound on</button>
+          <button type="button" class="exhibit__btn" data-role="motion" data-play="Play" data-pause="Pause">Play</button>
+        </div>
+
+        <audio class="exhibit__audio" src="/assets/sacred-art-in-motion-presence.m4a" loop preload="none"></audio>
+        <p class="exhibit__credit">Music: Harmony of Heaven</p>
+      </div>
+    </article>
+
     <article class="exhibit" id="radiance" aria-labelledby="radiance-title">
       <div class="exhibit__frame">
         <video
@@ -254,7 +316,7 @@
     });
   </script>
 
-  <script src="/js/sacred-gallery.js?v=1"></script>
+  <script src="/js/sacred-gallery.js?v=2"></script>
 
 </body>
 </html>
