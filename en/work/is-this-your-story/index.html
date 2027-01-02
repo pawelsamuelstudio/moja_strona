@@ -38,7 +38,7 @@
 
   <link rel="stylesheet" href="/css/layout.css?v=15">
   <link rel="stylesheet" href="/css/home-pages.css?v=42">
-  <link rel="stylesheet" href="/css/subpages.css?v=24">
+  <link rel="stylesheet" href="/css/subpages.css?v=26">
 
   <script type="application/ld+json">
 {
@@ -110,7 +110,7 @@
 
   <main>
 
-    <section class="white-section project-hero-section">
+    <section class="white-section project-hero-section project-hero-section--light">
       <div class="container">
 
         <div class="section-heading">
@@ -119,14 +119,7 @@
         </div>
 
         <div class="project-video-wrap">
-          <iframe
-            class="project-video-frame"
-            src="https://www.youtube-nocookie.com/embed/waOIVi67xk0?rel=0&modestbranding=1&controls=1"
-            title="Is This Your Story? – English version"
-            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-            loading="lazy"
-          ></iframe>
+          <a class="video-cover" href="https://www.youtube.com/watch?v=waOIVi67xk0" target="_blank" rel="noopener" data-src="https://www.youtube-nocookie.com/embed/waOIVi67xk0?rel=0&modestbranding=1&controls=1" data-class="project-video-frame" data-title="Is This Your Story? – English version" aria-label="Play video: Is This Your Story? – English version"><img src="/assets/is-this-your-story-okladka-filmu-1.webp" alt="Is This Your Story? – English version" width="1280" height="720" fetchpriority="high" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
       </div>
@@ -166,6 +159,7 @@
   <div id="site-footer"></div>
 
   <script src="/js/includesen.js?v=3"></script>
+  <script src="/js/video-cover.js?v=1" defer></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {
