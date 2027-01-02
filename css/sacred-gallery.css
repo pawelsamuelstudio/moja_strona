@@ -1,12 +1,12 @@
 /* Sacred Art in Motion: galeria animowanej sztuki sakralnej */
 .sacred {
-  --art: min(54rem, max(28rem, calc(100vh - 14.25rem)));
-  --art-wide: min(86rem, max(28rem, calc((100vh - 14.25rem) * 16 / 9)));
+  --art: min(54rem, max(28rem, calc(100vh - 16.25rem)));
+  --art-wide: min(86rem, max(28rem, calc((100vh - 16.25rem) * 16 / 9)));
   --label: 21rem;
   --gap: 2.75rem;
   background: #0e0d0b;
   color: #f2ece0;
-  padding: 1.5rem 1.5rem 4rem;
+  padding: 3.5rem 1.5rem 4rem;
 }
 
 .sacred-intro,
