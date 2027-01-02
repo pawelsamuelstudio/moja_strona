@@ -185,8 +185,24 @@ function initReviewVideos() {
     video.addEventListener("play", update);
     video.addEventListener("pause", update);
     video.addEventListener("ended", () => {
-      video.load(); // powrot do zdjecia startowego
+      // lagodny powrot do zdjecia startowego, potem przycisk
+      if (!video.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        video.load();
+        update();
+        return;
+      }
+      const poster = new Image();
+      poster.src = video.poster;
+      poster.alt = "";
+      poster.style.cssText = `position:absolute;left:${video.offsetLeft}px;top:${video.offsetTop}px;width:${video.offsetWidth}px;height:${video.offsetHeight}px;object-fit:cover;pointer-events:none;`;
+      video.after(poster);
+      poster.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 700, easing: "ease-in-out" });
+      button.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400, delay: 700, easing: "ease-out", fill: "backwards" });
       update();
+      setTimeout(() => {
+        if (video.ended) video.load();
+        setTimeout(() => poster.remove(), 150);
+      }, 700);
     });
   });
 }
