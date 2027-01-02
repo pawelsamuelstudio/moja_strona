@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/layout.css?v=15">
-  <link rel="stylesheet" href="/css/christian-animation.css?v=25">
+  <link rel="stylesheet" href="/css/christian-animation.css?v=26">
   <link rel="stylesheet" href="/css/reviews.css?v=18">
 
   <script type="application/ld+json">
@@ -170,7 +170,7 @@
                 >
                   <img
                     class="video-embed__poster"
-                    src="https://i.ytimg.com/vi/FIUXfFJEtaQ/maxresdefault.jpg"
+                    src="/assets/audio-amplifier-okladka-filmu-1.webp" width="1280" height="720"
                     alt="Wizualizacja 3D wzmacniacza audio"
                     loading="eager"
                     fetchpriority="high"
@@ -252,7 +252,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="ksBpeoHqVTg" aria-label="Odtwórz wideo: Kościół Ducha Świętego - 35 lat parafii">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Kościół Ducha Świętego - 35 lat parafii">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/ksBpeoHqVTg/hqdefault.jpg" alt="Kościół Ducha Świętego - 35 lat parafii" loading="lazy">
+                <img class="video-embed__poster" src="/assets/kosciol-ducha-swietego-okladka-filmu-1.webp" width="1280" height="720" alt="Kościół Ducha Świętego - 35 lat parafii" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -266,7 +266,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="TcMChFfgz8A" aria-label="Odtwórz wideo: Modern Iconostasis – wizualizacja 3D">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Modern Iconostasis – wizualizacja 3D">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/TcMChFfgz8A/hqdefault.jpg" alt="Modern Iconostasis – wizualizacja 3D" loading="lazy">
+                <img class="video-embed__poster" src="/assets/modern-iconostasis-3d-okladka-filmu-1.webp" width="1280" height="720" alt="Modern Iconostasis – wizualizacja 3D" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -280,7 +280,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="G7mrHogiUeo" aria-label="Odtwórz wideo: Bible Unbound – intro 3D">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Bible Unbound – intro 3D">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/G7mrHogiUeo/hqdefault.jpg" alt="Bible Unbound – intro 3D" loading="lazy">
+                <img class="video-embed__poster" src="/assets/bible-unbound-intro-okladka-filmu-1.webp" width="1280" height="720" alt="Bible Unbound – intro 3D" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -294,7 +294,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="stRJSlk5fY4" aria-label="Odtwórz wideo: Animacja produktowa 3D">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Animacja produktowa 3D">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/stRJSlk5fY4/hqdefault.jpg" alt="Animacja produktowa 3D" loading="lazy">
+                <img class="video-embed__poster" src="/assets/glosnik-3d-okladka-filmu-1.webp" width="1280" height="720" alt="Animacja produktowa 3D" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -598,7 +598,7 @@
         button.addEventListener("click", () => {
           const iframe = document.createElement("iframe");
 
-          iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`;
+          iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
           iframe.title = button.getAttribute("aria-label") || "Odtwarzacz YouTube";
           iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
           iframe.referrerPolicy = "strict-origin-when-cross-origin";

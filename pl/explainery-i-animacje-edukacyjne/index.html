@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/layout.css?v=15">
-  <link rel="stylesheet" href="/css/christian-animation.css?v=25">
+  <link rel="stylesheet" href="/css/christian-animation.css?v=26">
   <link rel="stylesheet" href="/css/reviews.css?v=18">
 
   <script type="application/ld+json">
@@ -167,7 +167,7 @@
                 >
                   <img
                     class="video-embed__poster"
-                    src="https://i.ytimg.com/vi/icSi1cRC6Yo/maxresdefault.jpg"
+                    src="/assets/gospel-okladka-filmu-1.webp" width="1280" height="720"
                     alt="The Gospel in 5 minutes - Bible Unbound"
                     loading="eager"
                     fetchpriority="high"
@@ -248,7 +248,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="ZeLpBjlH4Sc" aria-label="Odtwórz wideo: Historia apostoła Tomasza - Bible Unbound">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Historia apostoła Tomasza - Bible Unbound">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/ZeLpBjlH4Sc/hqdefault.jpg" alt="Historia apostoła Tomasza - Bible Unbound" loading="lazy">
+                <img class="video-embed__poster" src="/assets/tomasz-apostol-okladka-filmu-1.webp" width="1280" height="720" alt="Historia apostoła Tomasza - Bible Unbound" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -262,7 +262,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="2F8pKcr2vS0" aria-label="Odtwórz wideo: 4ECO – animacja 2D dla firmy">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: 4ECO – animacja 2D dla firmy">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/2F8pKcr2vS0/hqdefault.jpg" alt="4ECO – animacja 2D dla firmy" loading="lazy">
+                <img class="video-embed__poster" src="/assets/4-eco-okladka-filmu-1.webp" width="1280" height="720" alt="4ECO – animacja 2D dla firmy" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -276,7 +276,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="1dLIi0OSuck" aria-label="Odtwórz wideo: „A” – Ciekawie o&nbsp;antenach">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: „A” – Ciekawie o&nbsp;antenach">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/1dLIi0OSuck/hqdefault.jpg" alt="„A” – Ciekawie o&nbsp;antenach" loading="lazy">
+                <img class="video-embed__poster" src="/assets/ciekawie-o-antenach-okladka-filmu-1.webp" width="1280" height="720" alt="„A” – Ciekawie o&nbsp;antenach" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -290,7 +290,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="tPYfhLzhbqM" aria-label="Odtwórz wideo: Trileas - explainer">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Trileas - explainer">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/tPYfhLzhbqM/hqdefault.jpg" alt="Trileas - explainer" loading="lazy">
+                <img class="video-embed__poster" src="/assets/trileas-explainer-okladka-filmu-1.webp" width="1280" height="720" alt="Trileas - explainer" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -594,7 +594,7 @@
         button.addEventListener("click", () => {
           const iframe = document.createElement("iframe");
 
-          iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`;
+          iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
           iframe.title = button.getAttribute("aria-label") || "Odtwarzacz YouTube";
           iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
           iframe.referrerPolicy = "strict-origin-when-cross-origin";

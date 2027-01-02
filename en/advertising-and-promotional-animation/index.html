@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/layout.css?v=15">
-  <link rel="stylesheet" href="/css/christian-animation.css?v=25">
+  <link rel="stylesheet" href="/css/christian-animation.css?v=26">
   <link rel="stylesheet" href="/css/reviews.css?v=18">
 
   <script type="application/ld+json">
@@ -172,7 +172,7 @@
 
                   <img
                     class="video-embed__poster"
-                    src="https://i.ytimg.com/vi/CApKBfGXlPM/sddefault.jpg"
+                    src="/assets/nikifor-okladka-filmu-2.webp" width="1280" height="720"
                     alt="NIKIFOR – exhibition promo animation"
                     loading="eager"
                     fetchpriority="high"
@@ -254,7 +254,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="91JzURdjCRE" aria-label="Play video: III Kierunek Uwielbienie Forum">
               <button class="video-embed__button" type="button" aria-label="Play video: III Kierunek Uwielbienie Forum">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/91JzURdjCRE/hqdefault.jpg" alt="III Kierunek Uwielbienie Forum" loading="lazy">
+                <img class="video-embed__poster" src="/assets/kierunek-uwielbienie-2026-okladka-filmu-1.webp" width="800" height="450" alt="III Kierunek Uwielbienie Forum" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -268,7 +268,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="wNfCAErlFTM" aria-label="Play video: 12th Christian Granie Festival">
               <button class="video-embed__button" type="button" aria-label="Play video: 12th Christian Granie Festival">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/wNfCAErlFTM/hqdefault.jpg" alt="12th Christian Granie Festival" loading="lazy">
+                <img class="video-embed__poster" src="/assets/chrzescijanskie-granie-2023-okladka-filmu-1.webp" width="1280" height="720" alt="12th Christian Granie Festival" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -282,7 +282,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="FIUXfFJEtaQ" aria-label="Play video: 3D audio amplifier visualization">
               <button class="video-embed__button" type="button" aria-label="Play video: 3D audio amplifier visualization">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/FIUXfFJEtaQ/hqdefault.jpg" alt="3D audio amplifier visualization" loading="lazy">
+                <img class="video-embed__poster" src="/assets/audio-amplifier-okladka-filmu-1.webp" width="1280" height="720" alt="3D audio amplifier visualization" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -296,7 +296,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="GKdUFnXFZdM" aria-label="Play video: Panama in Kielce - WYD 2019">
               <button class="video-embed__button" type="button" aria-label="Play video: Panama in Kielce - WYD 2019">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/GKdUFnXFZdM/hqdefault.jpg" alt="Panama in Kielce - WYD 2019" loading="lazy">
+                <img class="video-embed__poster" src="/assets/panama-w-kielcach-okladka-filmu-1.webp" width="1280" height="720" alt="Panama in Kielce - WYD 2019" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -597,7 +597,7 @@
 
         button.addEventListener("click", () => {
           const iframe = document.createElement("iframe");
-          iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`;
+          iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
           iframe.title = button.getAttribute("aria-label") || "YouTube player";
           iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
           iframe.referrerPolicy = "strict-origin-when-cross-origin";

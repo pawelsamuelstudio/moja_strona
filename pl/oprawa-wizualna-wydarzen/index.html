@@ -39,7 +39,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/layout.css?v=15">
-  <link rel="stylesheet" href="/css/christian-animation.css?v=25">
+  <link rel="stylesheet" href="/css/christian-animation.css?v=26">
   <link rel="stylesheet" href="/css/reviews.css?v=18">
 
   <script type="application/ld+json">
@@ -170,7 +170,7 @@
 
                   <img
                     class="video-embed__poster"
-                    src="https://i.ytimg.com/vi/ykEF3ABpcco/maxresdefault.jpg"
+                    src="/assets/sdm-kielce-2025-okladka-filmu-1.webp" width="1280" height="720"
                     alt="Oprawa wizualna 40. ŚDM Diecezji Kieleckiej"
                     loading="eager"
                     fetchpriority="high"
@@ -255,7 +255,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="3m0Nr2fMblI" aria-label="Odtwórz wideo: Dynamiczne tła w pętli">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Dynamiczne tła w pętli">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/3m0Nr2fMblI/hqdefault.jpg" alt="Dynamiczne tła w pętli" loading="lazy">
+                <img class="video-embed__poster" src="/assets/oprawa-wizualna-wydarzen-okladka-filmu-1.webp" width="1280" height="720" alt="Dynamiczne tła w pętli" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -269,7 +269,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="FAtCpUVIFx8" aria-label="Odtwórz wideo: Kwadrat myśli – wizualizacja do wystawy">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Kwadrat myśli – wizualizacja do wystawy">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/FAtCpUVIFx8/hqdefault.jpg" alt="Kwadrat myśli – wizualizacja do wystawy" loading="lazy">
+                <img class="video-embed__poster" src="/assets/kwadrat-mysli-okladka-filmu-1.webp" width="1280" height="720" alt="Kwadrat myśli – wizualizacja do wystawy" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -283,7 +283,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="v43C5vfs3Ns" aria-label="Odtwórz wideo: Od ciszy do światła - Wielki Post i Wielkanoc">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Od ciszy do światła - Wielki Post i Wielkanoc">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/v43C5vfs3Ns/hqdefault.jpg" alt="Od ciszy do światła - Wielki Post i Wielkanoc" loading="lazy">
+                <img class="video-embed__poster" src="/assets/wielki-post-i-wielkanoc-2026-okladka-filmu-1.webp" width="1280" height="720" alt="Od ciszy do światła - Wielki Post i Wielkanoc" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -297,7 +297,7 @@
           <article class="video-card">
             <div class="video-embed video-embed--lite" data-video-id="ukNRBXDWYiw" aria-label="Odtwórz wideo: Oprawa wizualna filmu dokumentalnego">
               <button class="video-embed__button" type="button" aria-label="Odtwórz wideo: Oprawa wizualna filmu dokumentalnego">
-                <img class="video-embed__poster" src="https://i.ytimg.com/vi/ukNRBXDWYiw/hqdefault.jpg" alt="Oprawa wizualna filmu dokumentalnego" loading="lazy">
+                <img class="video-embed__poster" src="/assets/oprawa-wizualna-wydarzen-okladka-filmu-2.webp" width="1280" height="720" alt="Oprawa wizualna filmu dokumentalnego" loading="lazy">
                 <span class="video-embed__play" aria-hidden="true">▶</span>
               </button>
             </div>
@@ -716,7 +716,7 @@
 
         const iframe = document.createElement("iframe");
 
-        iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`;
+        iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
 
         iframe.title = button.getAttribute("aria-label") || "Odtwarzacz YouTube";
 
