@@ -123,19 +123,13 @@
         </div>
 
         <div class="project-video-wrap">
-          <video class="project-video-frame project-video-frame--contain" controls playsinline preload="metadata" poster="/assets/gods-and-people-exhibition-promo-poster.jpg" aria-label="Bogowie i ludzie – animacja promocyjna wystawy, wersja 16:9">
-            <source src="/assets/gods-and-people-exhibition-promo-16x9.mp4" type="video/mp4">
-          </video>
+          <a class="video-cover" href="/assets/gods-and-people-exhibition-promo-16x9.mp4" data-file="/assets/gods-and-people-exhibition-promo-16x9.mp4" data-class="project-video-frame project-video-frame--contain" data-title="Bogowie i ludzie – animacja promocyjna wystawy, wersja 16:9" aria-label="Odtwórz film: Bogowie i ludzie – animacja promocyjna wystawy, wersja 16:9"><img src="/assets/gods-and-people-exhibition-promo-poster.jpg" alt="Bogowie i ludzie – animacja promocyjna wystawy, wersja 16:9" width="1280" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
         <h2 class="project-subheading" style="margin-top:3rem;">Wersje 1:1 i&nbsp;9:16</h2>
         <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:flex-start;margin:1.5rem auto 0;max-width:56.25rem;">
-          <video controls playsinline preload="metadata" aria-label="Wersja kwadratowa 1:1" style="width:min(100%,25rem);aspect-ratio:1/1;border-radius:0.75rem;background:#000;display:block;">
-            <source src="/assets/gods-and-people-exhibition-promo-1x1.mp4" type="video/mp4">
-          </video>
-          <video controls playsinline preload="metadata" aria-label="Wersja pionowa 9:16" style="width:min(100%,14rem);aspect-ratio:9/16;border-radius:0.75rem;background:#000;display:block;">
-            <source src="/assets/gods-and-people-exhibition-promo-9x16.mp4" type="video/mp4">
-          </video>
+          <a class="video-cover" style="width:min(100%,25rem);aspect-ratio:1/1;border-radius:0.75rem;background:#000;display:block;height:auto;" href="/assets/gods-and-people-exhibition-promo-1x1.mp4" data-file="/assets/gods-and-people-exhibition-promo-1x1.mp4" data-class="" data-style="width:min(100%,25rem);aspect-ratio:1/1;border-radius:0.75rem;background:#000;display:block;" data-title="Wersja kwadratowa 1:1" aria-label="Odtwórz film: Wersja kwadratowa 1:1"><img src="/assets/gods-and-people-exhibition-promo-1x1-poster.webp" alt="Wersja kwadratowa 1:1" width="720" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
+          <a class="video-cover video-cover--v" style="width:min(100%,14rem);aspect-ratio:9/16;border-radius:0.75rem;background:#000;display:block;height:auto;" href="/assets/gods-and-people-exhibition-promo-9x16.mp4" data-file="/assets/gods-and-people-exhibition-promo-9x16.mp4" data-class="" data-style="width:min(100%,14rem);aspect-ratio:9/16;border-radius:0.75rem;background:#000;display:block;" data-title="Wersja pionowa 9:16" aria-label="Odtwórz film: Wersja pionowa 9:16"><img src="/assets/gods-and-people-exhibition-promo-9x16-poster.webp" alt="Wersja pionowa 9:16" width="720" height="1280" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
       </div>
@@ -192,6 +186,7 @@
   <div id="site-footer"></div>
 
   <script src="/js/includespl.js"></script>
+  <script src="/js/video-cover.js?v=2" defer></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {

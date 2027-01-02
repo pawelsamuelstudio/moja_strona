@@ -120,21 +120,15 @@
 
         <div class="media-mosaic">
           <div class="media-mosaic__row media-mosaic__row--hv">
-            <video class="media-mosaic__item media-mosaic__item--h" controls playsinline preload="metadata" poster="/assets/okolotowicz-logo-3d-animation-poster.jpg" aria-label="okolotowicz.eu 3D logo animation – horizontal 16:9">
-              <source src="/assets/okolotowicz-logo-3d-animation.mp4" type="video/mp4">
-            </video>
-            <video class="media-mosaic__item media-mosaic__item--v" controls playsinline preload="metadata" poster="/assets/okolotowicz-logo-3d-animation-vertical-poster.jpg" aria-label="okolotowicz.eu 3D logo animation – vertical 9:16">
-              <source src="/assets/okolotowicz-logo-3d-animation-vertical.mp4" type="video/mp4">
-            </video>
+            <a class="video-cover media-mosaic__item media-mosaic__item--h" href="/assets/okolotowicz-logo-3d-animation.mp4" data-file="/assets/okolotowicz-logo-3d-animation.mp4" data-class="media-mosaic__item media-mosaic__item--h" data-title="okolotowicz.eu 3D logo animation – horizontal 16:9" aria-label="Play video: okolotowicz.eu 3D logo animation – horizontal 16:9"><img src="/assets/okolotowicz-logo-3d-animation-poster.jpg" alt="okolotowicz.eu 3D logo animation – horizontal 16:9" width="1280" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
+            <a class="video-cover video-cover--v media-mosaic__item media-mosaic__item--v" href="/assets/okolotowicz-logo-3d-animation-vertical.mp4" data-file="/assets/okolotowicz-logo-3d-animation-vertical.mp4" data-class="media-mosaic__item media-mosaic__item--v" data-title="okolotowicz.eu 3D logo animation – vertical 9:16" aria-label="Play video: okolotowicz.eu 3D logo animation – vertical 9:16"><img src="/assets/okolotowicz-logo-3d-animation-vertical-poster.jpg" alt="okolotowicz.eu 3D logo animation – vertical 9:16" width="540" height="960" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
           </div>
         </div>
 
         <h2 class="project-subheading">Full 3D logo animation</h2>
 
         <div class="project-video-wrap">
-          <video class="project-video-frame project-video-frame--contain" controls playsinline preload="metadata" poster="/assets/okolotowicz-logo-3d-animation-full-poster.jpg" aria-label="okolotowicz.eu 3D logo animation – full logo animation">
-            <source src="/assets/okolotowicz-logo-3d-animation-full.mp4" type="video/mp4">
-          </video>
+          <a class="video-cover" href="/assets/okolotowicz-logo-3d-animation-full.mp4" data-file="/assets/okolotowicz-logo-3d-animation-full.mp4" data-class="project-video-frame project-video-frame--contain" data-title="okolotowicz.eu 3D logo animation – full logo animation" aria-label="Play video: okolotowicz.eu 3D logo animation – full logo animation"><img src="/assets/okolotowicz-logo-3d-animation-full-poster.jpg" alt="okolotowicz.eu 3D logo animation – full logo animation" width="1280" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
       </div>
@@ -197,6 +191,7 @@
   <div id="site-footer"></div>
 
   <script src="/js/includesen.js?v=3"></script>
+  <script src="/js/video-cover.js?v=2" defer></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {

@@ -119,9 +119,7 @@
         </div>
 
         <div class="project-video-wrap">
-          <video class="project-video-frame project-video-frame--contain" controls playsinline preload="metadata" poster="/assets/moses-intro-bible-unbound-cover.jpg" aria-label="Bible Unbound - “The Entire Life of Moses” intro">
-            <source src="/assets/moses-intro-bible-unbound.mp4" type="video/mp4">
-          </video>
+          <a class="video-cover" href="/assets/moses-intro-bible-unbound.mp4" data-file="/assets/moses-intro-bible-unbound.mp4" data-class="project-video-frame project-video-frame--contain" data-title="Bible Unbound - “The Entire Life of Moses” intro" aria-label="Play video: Bible Unbound - “The Entire Life of Moses” intro"><img src="/assets/moses-intro-bible-unbound-cover.jpg" alt="Bible Unbound - “The Entire Life of Moses” intro" width="1280" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
       </div>
@@ -169,6 +167,7 @@
   <div id="site-footer"></div>
 
   <script src="/js/includesen.js?v=3"></script>
+  <script src="/js/video-cover.js?v=2" defer></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {

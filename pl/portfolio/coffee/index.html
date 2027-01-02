@@ -123,9 +123,7 @@
         </div>
 
         <div class="project-video-wrap">
-          <video class="project-video-frame project-video-frame--contain" controls playsinline preload="metadata" poster="/assets/coffee-3d-animation-poster.jpg" aria-label="Coffee – animacja 3D kawy">
-            <source src="/assets/coffee-3d-animation.mp4" type="video/mp4">
-          </video>
+          <a class="video-cover" href="/assets/coffee-3d-animation.mp4" data-file="/assets/coffee-3d-animation.mp4" data-class="project-video-frame project-video-frame--contain" data-title="Coffee – animacja 3D kawy" aria-label="Odtwórz film: Coffee – animacja 3D kawy"><img src="/assets/coffee-3d-animation-poster.jpg" alt="Coffee – animacja 3D kawy" width="1280" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
       </div>
@@ -177,6 +175,7 @@
   <div id="site-footer"></div>
 
   <script src="/js/includespl.js"></script>
+  <script src="/js/video-cover.js?v=2" defer></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {

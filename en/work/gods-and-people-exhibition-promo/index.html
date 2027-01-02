@@ -119,19 +119,13 @@
         </div>
 
         <div class="project-video-wrap">
-          <video class="project-video-frame project-video-frame--contain" controls playsinline preload="metadata" poster="/assets/gods-and-people-exhibition-promo-poster.jpg" aria-label="Gods and People – exhibition promo animation, 16:9 version">
-            <source src="/assets/gods-and-people-exhibition-promo-16x9.mp4" type="video/mp4">
-          </video>
+          <a class="video-cover" href="/assets/gods-and-people-exhibition-promo-16x9.mp4" data-file="/assets/gods-and-people-exhibition-promo-16x9.mp4" data-class="project-video-frame project-video-frame--contain" data-title="Gods and People – exhibition promo animation, 16:9 version" aria-label="Play video: Gods and People – exhibition promo animation, 16:9 version"><img src="/assets/gods-and-people-exhibition-promo-poster.jpg" alt="Gods and People – exhibition promo animation, 16:9 version" width="1280" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
         <h2 class="project-subheading" style="margin-top:3rem;">1:1 and&nbsp;9:16 versions</h2>
         <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:flex-start;margin:1.5rem auto 0;max-width:56.25rem;">
-          <video controls playsinline preload="metadata" aria-label="Square 1:1 version" style="width:min(100%,25rem);aspect-ratio:1/1;border-radius:0.75rem;background:#000;display:block;">
-            <source src="/assets/gods-and-people-exhibition-promo-1x1.mp4" type="video/mp4">
-          </video>
-          <video controls playsinline preload="metadata" aria-label="Vertical 9:16 version" style="width:min(100%,14rem);aspect-ratio:9/16;border-radius:0.75rem;background:#000;display:block;">
-            <source src="/assets/gods-and-people-exhibition-promo-9x16.mp4" type="video/mp4">
-          </video>
+          <a class="video-cover" style="width:min(100%,25rem);aspect-ratio:1/1;border-radius:0.75rem;background:#000;display:block;height:auto;" href="/assets/gods-and-people-exhibition-promo-1x1.mp4" data-file="/assets/gods-and-people-exhibition-promo-1x1.mp4" data-class="" data-style="width:min(100%,25rem);aspect-ratio:1/1;border-radius:0.75rem;background:#000;display:block;" data-title="Square 1:1 version" aria-label="Play video: Square 1:1 version"><img src="/assets/gods-and-people-exhibition-promo-1x1-poster.webp" alt="Square 1:1 version" width="720" height="720" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
+          <a class="video-cover video-cover--v" style="width:min(100%,14rem);aspect-ratio:9/16;border-radius:0.75rem;background:#000;display:block;height:auto;" href="/assets/gods-and-people-exhibition-promo-9x16.mp4" data-file="/assets/gods-and-people-exhibition-promo-9x16.mp4" data-class="" data-style="width:min(100%,14rem);aspect-ratio:9/16;border-radius:0.75rem;background:#000;display:block;" data-title="Vertical 9:16 version" aria-label="Play video: Vertical 9:16 version"><img src="/assets/gods-and-people-exhibition-promo-9x16-poster.webp" alt="Vertical 9:16 version" width="720" height="1280" decoding="async"><span class="video-cover__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg></span></a>
         </div>
 
       </div>
@@ -188,6 +182,7 @@
   <div id="site-footer"></div>
 
   <script src="/js/includesen.js?v=3"></script>
+  <script src="/js/video-cover.js?v=2" defer></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {
