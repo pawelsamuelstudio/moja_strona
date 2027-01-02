@@ -299,3 +299,68 @@ main.list-page {
     text-align: center;
   }
 }
+
+/* =========================
+   CIEMNE TLO PORTFOLIO / WORK
+   ten sam kolor co galeria sztuki sakralnej
+   ========================= */
+.list-intro-section,
+.list-gallery-section {
+  background: #0e0d0b;
+  color: #f2ece0;
+}
+
+.list-gallery-section {
+  margin-top: -1px;
+}
+
+.list-intro-section .section-title,
+.list-gallery-section .portfolio-category__intro p {
+  color: #f2ece0;
+}
+
+.list-intro-section .section-separator {
+  background: var(--color-accent, #f0bb1c);
+}
+
+.list-gallery-section .portfolio-card {
+  background: #191714;
+  border-color: #3a362f;
+}
+
+.list-gallery-section .portfolio-card__title,
+.list-gallery-section .portfolio-badge {
+  color: #f2ece0;
+}
+
+.list-gallery-section .portfolio-card__text {
+  color: #c9bfab;
+}
+
+.list-gallery-section .portfolio-badge--award {
+  color: #1e1e1e;
+}
+
+.list-gallery-section .portfolio-card:focus-visible {
+  outline: 3px solid var(--color-accent, #f0bb1c);
+  outline-offset: 3px;
+}
+
+.list-gallery-section .portfolio-filter {
+  border-color: #7a7263;
+  color: #f2ece0;
+}
+
+.list-gallery-section .portfolio-filter:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.list-gallery-section .portfolio-filter[aria-pressed="true"] {
+  border-color: var(--color-accent, #f0bb1c);
+  background: var(--color-accent, #f0bb1c);
+  color: #1e1e1e;
+}
+
+.list-gallery-section .portfolio-filter__count {
+  opacity: 0.75;
+}
