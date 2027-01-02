@@ -654,3 +654,43 @@ main.subpage-content {
 .project-case__wide {
   grid-column: 1 / -1;
 }
+
+/* =========================
+   CIEMNA GORA PODSTRON PROJEKTOW
+   tytul i film na ciemnym tle, opis i proces na bialym
+   ========================= */
+.project-hero-section {
+  background: #0e0d0b;
+  color: #f2ece0;
+  padding-bottom: 3rem;
+}
+
+.project-hero-section :is(h1, h2, h3, p, figcaption, strong) {
+  color: #f2ece0;
+}
+
+.project-hero-section a:not(.btn) {
+  color: var(--color-accent, #f0bb1c);
+}
+
+.project-hero-section .section-separator {
+  background: var(--color-accent, #f0bb1c);
+}
+
+.project-hero-section .project-media-card {
+  border-color: #3a362f;
+}
+
+.project-hero-section + .project-content-section {
+  padding-top: 4rem;
+}
+
+@media (max-width: 768px) {
+  .project-hero-section {
+    padding-bottom: 1.5rem;
+  }
+
+  .project-hero-section + .project-content-section {
+    padding-top: 2.5rem;
+  }
+}
